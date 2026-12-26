@@ -1,5 +1,3 @@
-# 更新日志
-
 ## 0.1.0
 
 - 首次发布 DooTask 组织文化与赞赏积分插件（`kudos`），采用 100% MoonBit 1.0 Native 单二进制 + SQLite WAL + React 19 + Tailwind v4 + Radix UI 架构。

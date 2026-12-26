@@ -1,5 +1,3 @@
-# Changelog
-
 ## 0.1.0
 
 - Initial release of DooTask Kudos & Culture (`kudos`) built on 100% MoonBit 1.0 Native + SQLite WAL + React 19 + Tailwind v4 + Radix UI.
