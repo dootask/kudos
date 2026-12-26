@@ -1,0 +1,20 @@
+name:
+  en: Kudos & Culture
+  zh: 组织文化与赞赏积分
+description:
+  en: Enterprise culture recognition, peer-to-peer kudos points, value badges, monthly allowance anti-fraud controls, team leaderboards, welfare rewards mall, HR redemption fulfillment, and dual-sheet Excel ledgers for DooTask.
+  zh: 面向 DooTask 的企业组织文化激励与赞赏积分中心，提供每月可赠予额度防刷控制、企业价值观徽章赞赏卡、团队文化动态墙与加赞互动、月度/季度荣耀榜单、积分福利商城、行政核销发放闭环与双工作表 Excel 台账导出。
+author: kuaifan
+website: https://www.dootask.com/
+github: https://github.com/dootask/kudos
+tags:
+  - 组织文化
+  - 赞赏
+  - 积分
+  - 福利兑换
+  - 激励
+  - kudos
+  - recognition
+categories:
+  - collaboration
+  - productivity
