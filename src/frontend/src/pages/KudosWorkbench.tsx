@@ -243,13 +243,32 @@ export function KudosWorkbench() {
   const pendingBadge = me?.wallet?.pendingRedemptions ?? 0
   const unseenBadge = me?.wallet?.unseenKudos ?? 0
 
-  const tabs: Array<{ id: ActiveTab; label: string; badge?: number }> = [
-    { id: 'wall', label: t('tabWall'), badge: unseenBadge },
-    { id: 'leaderboard', label: t('tabLeaderboard') },
-    { id: 'mall', label: t('tabMall') },
+  const tabs: Array<{
+    id: ActiveTab
+    label: string
+    mobileLabel: string
+    badge?: number
+  }> = [
+    {
+      id: 'wall',
+      label: t('tabWall'),
+      mobileLabel: t('tabWallShort'),
+      badge: unseenBadge,
+    },
+    {
+      id: 'leaderboard',
+      label: t('tabLeaderboard'),
+      mobileLabel: t('tabLeaderboardShort'),
+    },
+    {
+      id: 'mall',
+      label: t('tabMall'),
+      mobileLabel: t('tabMallShort'),
+    },
     {
       id: 'ledger',
       label: t('tabLedger'),
+      mobileLabel: t('tabLedgerShort'),
       badge: isAdmin ? pendingBadge : undefined,
     },
   ]
@@ -335,7 +354,7 @@ export function KudosWorkbench() {
                     : 'font-medium text-muted-foreground'
                 }`}
               >
-                <span className="truncate">{item.label}</span>
+                <span className="truncate">{item.mobileLabel}</span>
                 {item.badge !== undefined && item.badge > 0 && (
                   <span className="inline-flex h-[16px] min-w-[16px] shrink-0 items-center justify-center rounded-full bg-[var(--warning-soft)] px-1 text-[10px] font-semibold leading-none tabular-nums text-[var(--warning-text)]">
                     {item.badge}
