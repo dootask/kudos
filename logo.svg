@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <rect width="128" height="128" rx="28" fill="#84C56A"/>
-  <circle cx="64" cy="54" r="28" fill="#FFFFFF" fill-opacity="0.96"/>
-  <path d="M50 76L44 104L64 94L84 104L78 76" fill="#FFFFFF" fill-opacity="0.9"/>
-  <path d="M64 38L68.4 47.4L78.6 48.8L71.2 55.8L73 66L64 61.1L55 66L56.8 55.8L49.4 48.8L59.6 47.4L64 38Z" fill="#84C56A"/>
-  <circle cx="96" cy="34" r="9" fill="#347D1A"/>
-  <path d="M96 29V39M91 34H101" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+  <rect width="128" height="128" rx="32" fill="#E56B9A"/>
+  <g transform="translate(64 64) scale(0.85) translate(-64 -64)">
+  <path d="M46 76L38 106L55 98L64 106V78H46Z" fill="#FFFFFF" fill-opacity="0.72"/>
+  <path d="M82 76L90 106L73 98L64 106V78H82Z" fill="#FFFFFF" fill-opacity="0.52"/>
+  <circle cx="64" cy="54" r="30" fill="#FFFFFF"/>
+  <path d="M64 33L70.1 45.4L83.8 47.4L73.9 57L76.2 70.6L64 64.2L51.8 70.6L54.1 57L44.2 47.4L57.9 45.4L64 33Z" fill="#E56B9A"/>
+  <circle cx="28" cy="36" r="4" fill="#FFFFFF" fill-opacity="0.78"/>
+  <circle cx="100" cy="40" r="3.5" fill="#FFFFFF" fill-opacity="0.78"/>
+  </g>
 </svg>

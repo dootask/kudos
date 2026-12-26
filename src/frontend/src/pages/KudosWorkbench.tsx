@@ -279,7 +279,7 @@ export function KudosWorkbench() {
       <header className="kd-header">
         <div className="flex min-w-0 flex-1 items-center gap-3">
           <div className="flex min-w-0 items-center gap-2">
-            <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#84c56a] text-white">
+            <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-white shadow-xs" style={{ backgroundColor: '#E56B9A' }}>
               <Award className="h-4 w-4" />
             </div>
             <h1 className="truncate text-[15px] font-bold tracking-tight text-[var(--text)]">

@@ -1,17 +1,38 @@
-# Kudos & Culture (`kudos`)
+# Kudos & Culture
 
-Enterprise culture recognition, peer-to-peer kudos points, team leaderboards, and welfare rewards redemption for DooTask.
+Celebrate everyday wins and teamwork with value badges, peer-to-peer kudos points, team leaderboards, and a rewards mall.
 
-## Highlights
+<!-- github-only-start -->
+![Kudos & Culture Preview](docs/preview.png)
+<!-- github-only-end -->
 
-- **Monthly Giving Allowance & Anti-Fraud Controls**: Every member receives a monthly non-rolling giving allowance (default 100 pts/month) separate from their permanent earned points balance. SQLite atomic transactions strictly block self-kudos (`HTTP 400 SELF_KUDOS_FORBIDDEN`) and overspending (`HTTP 409 ALLOWANCE_EXCEEDED`).
-- **Value Badges & Recognition Wall**: Send kudos to one or multiple colleagues in seconds using DooTask's native user picker, attach customizable enterprise value badges, react with applause/salute/cheer (including optional `+5` micro-bonus), leave blessings, and optionally broadcast cards to a designated DooTask culture group.
-- **Honor Leaderboards**: View Top Recipients, Top Givers (Mentors/Supporters), and Value Badge distributions by Month, Quarter, or Year.
-- **Welfare Rewards Mall & HR Fulfillment**: Admins publish tangible perks with point costs, stock counts, and optional images. Employees redeem earned points atomically (`HTTP 409 INSUFFICIENT_POINTS` / `HTTP 409 OUT_OF_STOCK`), and HR/Admin fulfills orders with voucher codes and automated DooTask notifications — or rejects/cancels with automatic points & stock refund.
-- **Points Ledger & Dual-Sheet Excel Export**: Full transparent ledger plus one-click dual-sheet `.xlsx` export (Sheet 1: Kudos & Value Distribution; Sheet 2: Welfare Redemptions & Fulfillment Ledger) delivered via 60-second one-time short links.
+## Key Features
 
-## Tech Stack
+- **Value Badges & Peer Kudos**: Recognize teammates with company value badges, heartfelt notes, and bonus points.
+- **Monthly Giving Allowance**: Give every member a fair monthly allowance to keep recognition genuine and balanced.
+- **Culture Wall & Boosts**: Browse team shoutouts, send likes, and boost great stories with extra points.
+- **Team Leaderboards**: Highlight top recipients, generous givers, and value champions by month or quarter.
+- **Rewards Mall & Fulfillment**: Let employees redeem points for perks while HR/Admin fulfills orders and exports ledgers.
 
-- **Backend**: 100% MoonBit 1.0 Native single binary + SQLite WAL (`${DATA_DIR}/kudos.db`) + pre-compressed `.br`/`.gz` SPA hosting.
-- **Frontend**: React 19 + Vite 7 + TypeScript + Tailwind v4 + Radix UI + Lucide Icons.
-- **Container Image**: `dootask/kudos:0.1.0` (distroless, <= 35 MB).
+## Ideal For
+
+- HR & Culture Teams: bring company values to life through everyday peer recognition
+- Cross-Functional Teams: thank teammates immediately after launches or critical support
+- Admin Teams: run a digital perks store with streamlined fulfillment tracking
+
+## Quick Start
+
+1. Admins configure company value badges and stock items in the Rewards Mall.
+2. Team members click Send Kudos to pick a teammate, value badge, points, and message.
+3. Recipients redeem earned points in the mall while admins fulfill orders in the Ledger tab.
+
+<!-- github-only-start -->
+---
+
+## About DooTask
+
+This plugin is built for **[DooTask](https://github.com/kuaifan/dootask)**, an open-source project collaboration and team messaging platform. Install it with one click from the DooTask App Store.
+
+- Main Repository: [https://github.com/kuaifan/dootask](https://github.com/kuaifan/dootask)
+- Website: [https://www.dootask.com](https://www.dootask.com)
+<!-- github-only-end -->
