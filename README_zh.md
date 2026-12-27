@@ -3,7 +3,10 @@
 把日常协作中的每一次互助与闪光点变成看得见的认可，用价值观赞赏卡、月度配额积分与福利商城激发团队正向文化。
 
 <!-- github-only-start -->
-![组织文化与赞赏积分界面预览](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="组织文化与赞赏积分界面预览" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## 核心功能

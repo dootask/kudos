@@ -3,7 +3,10 @@
 Celebrate everyday wins and teamwork with value badges, peer-to-peer kudos points, team leaderboards, and a rewards mall.
 
 <!-- github-only-start -->
-![Kudos & Culture Preview](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="Kudos & Culture Preview" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## Key Features
