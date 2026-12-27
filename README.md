@@ -1,6 +1,6 @@
 # Kudos & Culture
 
-Celebrate everyday wins and teamwork with value badges, peer-to-peer kudos points, team leaderboards, and a rewards mall.
+A quick "thanks" in a side chat disappears by lunch, and annual reviews come way too late. Send a value badge with a real story to the team wall so everyday help gets noticed, stays visible, and adds up to perks people actually want.
 
 <!-- github-only-start -->
 <picture>
@@ -11,23 +11,23 @@ Celebrate everyday wins and teamwork with value badges, peer-to-peer kudos point
 
 ## Key Features
 
-- **Value Badges & Peer Kudos**: Recognize teammates with company value badges, heartfelt notes, and bonus points.
-- **Monthly Giving Allowance**: Give every member a fair monthly allowance to keep recognition genuine and balanced.
-- **Culture Wall & Boosts**: Browse team shoutouts, send likes, and boost great stories with extra points.
-- **Team Leaderboards**: Highlight top recipients, generous givers, and value champions by month or quarter.
-- **Rewards Mall & Fulfillment**: Let employees redeem points for perks while HR/Admin fulfills orders and exports ledgers.
+- **Public Shoutouts with Value Badges**: Pick one or more colleagues, attach a custom company value badge, choose a point amount (10 / 20 / 30 / 50), and share what they did. Recipients get an instant DooTask bot alert, and posts can mirror into your team culture group.
+- **Two-Wallet Point Pool That Prevents Gaming**: Everyone gets a **Monthly Giving Allowance** (default 100 pts, resets on the 1st with no rollover so people actually use it) separate from their **Earned Balance** (never expires, spendable on perks). Self-kudos and self-boosts are blocked automatically, and multi-recipient shoutouts check the full total before posting.
+- **Culture Wall & +5 Boosts**: Browse team shoutouts, leave blessings, and tap **+5 Boost** to chip in extra points from your own monthly allowance when someone's story stands out.
+- **Leaderboards by Period & Value**: Filter top recipients, generous givers, and value champions across the month, quarter, or year—ready for all-hands callouts.
+- **Rewards Mall & Safe Refund Fulfillment**: Employees spend earned points on half-day PTO passes, coffee cards, or company swag with instant stock and point checks. Admins fulfill orders with pickup notes or voucher codes from the HR Fulfillment Desk; if an employee cancels or an admin rejects a pending order, both points and item stock refund automatically into the ledger, with dual-sheet Excel export.
 
 ## Ideal For
 
-- HR & Culture Teams: bring company values to life through everyday peer recognition
-- Cross-Functional Teams: thank teammates immediately after launches or critical support
-- Admin Teams: run a digital perks store with streamlined fulfillment tracking
+- Project & Cross-Functional Teams: thank teammates right after a release, late-night fix, or clutch assist
+- HR & Culture Leads: turn poster-wall company values into real peer stories people actually read
+- Admin Teams: run a perk catalog and track redemptions without juggling manual spreadsheets
 
 ## Quick Start
 
-1. Admins configure company value badges and stock items in the Rewards Mall.
-2. Team members click Send Kudos to pick a teammate, value badge, points, and message.
-3. Recipients redeem earned points in the mall while admins fulfill orders in the Ledger tab.
+1. Open **Kudos & Culture** from the DooTask App Center. Admins start in **Ledger & HR → Rules & Badges** to set the monthly allowance, optional culture chat group, and value badges, then stock items in **Rewards Mall**.
+2. Any team member can click **Send Kudos**, pick colleagues and a value badge, add points, and write a concrete thank-you note.
+3. Recipients spend earned points in **Rewards Mall**, while admins process and fulfill pending requests in **Ledger & HR → HR Fulfillment Desk**.
 
 <!-- github-only-start -->
 ---

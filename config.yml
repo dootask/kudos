@@ -2,8 +2,8 @@ name:
   en: Kudos & Culture
   zh: 组织文化与赞赏积分
 description:
-  en: Peer recognition and culture rewards hub with value badges, team wall, leaderboards, and a perks mall.
-  zh: 企业文化与赞赏积分中心，支持价值观徽章、动态赞赏墙、荣耀榜与福利兑换。
+  en: Give teammates public value badges. Monthly giving caps prevent gaming, and earned points buy real perks.
+  zh: 发枚价值观徽章公开夸同事，月度积分池防刷分，攒够分去商城换周边假期。
 author: kuaifan
 website: https://www.dootask.com/
 github: https://github.com/dootask/kudos
