@@ -796,7 +796,7 @@ pub fn Store::seed_if_empty(self : Store) -> Unit raise @plugin_kit.ApiFail {
       ),
       (
         "reward-swag-box",
-        "DooTask 定制文化周边礼盒",
+        "企业定制文化周边礼盒",
         "内含极简保温杯、定制重磅卫衣与极客贴纸套装，支持快递到家或前台自提。",
         "swag",
         "gift",
@@ -1137,7 +1137,7 @@ pub fn Store::seed_if_empty(self : Store) -> Unit raise @plugin_kit.ApiFail {
       "UPDATE user_wallets SET earned_balance = earned_balance - 120, total_spent = total_spent + 120, updated_at = '\{r2_iso}' WHERE user_id = 9006;",
     )
     let ins_rd2 = self.conn.prepare(
-      "INSERT INTO redemptions(id, reward_id, reward_title, reward_icon, user_id, user_name, user_avatar, points_spent, quantity, status, user_note, voucher_code, admin_note, handled_by, handled_by_name, handled_at, created_at, updated_at) VALUES ('redeem-seed-02', 'reward-swag-box', 'DooTask 定制文化周边礼盒', 'gift', 9006, '吴景行', '', 120, 1, 'fulfilled', '卫衣尺码 L，前台自提即可', 'DT-SWAG-2026-088', '已备好 L 码礼盒放在 B 座 3 楼前台，随时来领', 9005, '许若涵', ?2, ?1, ?2)",
+      "INSERT INTO redemptions(id, reward_id, reward_title, reward_icon, user_id, user_name, user_avatar, points_spent, quantity, status, user_note, voucher_code, admin_note, handled_by, handled_by_name, handled_at, created_at, updated_at) VALUES ('redeem-seed-02', 'reward-swag-box', '企业定制文化周边礼盒', 'gift', 9006, '吴景行', '', 120, 1, 'fulfilled', '卫衣尺码 L，前台自提即可', 'DT-SWAG-2026-088', '已备好 L 码礼盒放在 B 座 3 楼前台，随时来领', 9005, '许若涵', ?2, ?1, ?2)",
     ) catch {
       e => raise @plugin_kit.Internal("seed redeem2: \{@debug.to_string(e)}")
     }
@@ -1153,7 +1153,7 @@ pub fn Store::seed_if_empty(self : Store) -> Unit raise @plugin_kit.ApiFail {
       60,
       "reward_redeemed",
       "redeem-seed-02",
-      "兑换福利：DooTask 定制文化周边礼盒 × 1",
+      "兑换福利：企业定制文化周边礼盒 × 1",
       r2_iso,
       r2_ts,
     )

@@ -55,7 +55,7 @@ const messages = {
 
     // Send Kudos Modal
     sendModalTitle: '发送价值观赞赏卡',
-    sendModalSubtitle: '用具体的肯定点亮团队文化，被赞赏人将即时收到 DooTask 通知',
+    sendModalSubtitle: '用具体的肯定点亮团队文化，被赞赏人将即时收到消息通知',
     fieldRecipients: '赞赏对象',
     selectRecipientsBtn: '选择同事',
     addMoreRecipients: '继续选人',
@@ -67,7 +67,7 @@ const messages = {
     fieldMessage: '赞赏事迹',
     messagePlaceholder:
       '写下具体让你感动或钦佩的事情，例如：凌晨一起排查线上问题、主动跨部门补位交付...',
-    fieldSyncWall: '同步推送赞赏卡片至 DooTask 文化群',
+    fieldSyncWall: '同步推送赞赏卡片至团队文化群',
     syncWallGroupConfigured: '将同步至：{group}',
     syncWallGroupNotSet: '文化管理员可在「账本与核销 -> 规则配置」中绑定文化群',
     costPreview: '本次共消耗 {total} 积分（本月剩余 {remaining} / {limit}）',
@@ -171,7 +171,7 @@ const messages = {
     configAllowanceTitle: '每月默认赠予额度',
     configAllowanceDesc: '每位成员每月可赠送给同事的总积分（次月自动重置不累计）',
     configWallGroupTitle: '文化赞赏墙同步群',
-    configWallGroupDesc: '绑定 DooTask 群聊后，公开赞赏卡片将自动同步推送至该群',
+    configWallGroupDesc: '绑定群聊后，公开赞赏卡片将自动同步推送至该群',
     pickGroupBtn: '原生选群',
     clearGroupBtn: '解绑群聊',
     groupNotBound: '尚未绑定同步群聊',
@@ -241,7 +241,7 @@ const messages = {
     markedSeenToast: 'Unread kudos alerts cleared',
 
     sendModalTitle: 'Send Value Recognition',
-    sendModalSubtitle: 'Celebrate great work — recipients receive an instant DooTask alert',
+    sendModalSubtitle: 'Celebrate great work — recipients receive an instant notification',
     fieldRecipients: 'Colleagues',
     selectRecipientsBtn: 'Select Colleagues',
     addMoreRecipients: 'Add More',
@@ -253,7 +253,7 @@ const messages = {
     fieldMessage: 'Recognition Story',
     messagePlaceholder:
       'Describe what stood out and how they embodied this value...',
-    fieldSyncWall: 'Broadcast card to DooTask culture group',
+    fieldSyncWall: 'Broadcast card to team culture group',
     syncWallGroupConfigured: 'Sync target: {group}',
     syncWallGroupNotSet: 'Culture admins can bind a group in Ledger & HR -> Rules',
     costPreview: 'Total cost: {total} pts (Remaining: {remaining} / {limit})',
@@ -353,7 +353,7 @@ const messages = {
     configAllowanceTitle: 'Monthly Giving Allowance',
     configAllowanceDesc: 'Points each member can give per month (resets on the 1st)',
     configWallGroupTitle: 'Culture Wall Sync Group',
-    configWallGroupDesc: 'Auto-post public recognition cards to a DooTask group chat',
+    configWallGroupDesc: 'Auto-post public recognition cards to a group chat',
     pickGroupBtn: 'Select Group',
     clearGroupBtn: 'Unbind',
     groupNotBound: 'No sync group bound yet',

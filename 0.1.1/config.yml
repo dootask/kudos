@@ -1,7 +1,7 @@
 require_version:
   version: ">= 1.11.0"
   reason:
-    en: "Requires DooTask 1.11.0+ app window and app token support"
+    en: "Requires host platform 1.11.0+ app window and app token support"
     zh: "需要主程序 1.11.0+ 应用窗口和应用令牌支持"
 
 permissions:
@@ -27,8 +27,8 @@ fields:
       en: Select HR or culture admins who can manage badges, rewards, fulfillment, and settings
       zh: 选择可管理价值观徽章、福利商城、兑换核销与系统规则的文化管理员
     description:
-      en: Leave empty to let DooTask system administrators act as culture admins. Restart the app after changing.
-      zh: 留空时默认 DooTask 系统管理员担任文化管理员；修改后需重启应用生效
+      en: Leave empty to let workspace system administrators act as culture admins. Restart the app after changing.
+      zh: 留空时默认系统管理员担任文化管理员；修改后需重启应用生效
     type: user_select
   - name: KUDOS_MONTHLY_ALLOWANCE
     label:
@@ -50,8 +50,8 @@ fields:
       en: Optional group dialog ID for auto-broadcasting recognition cards
       zh: 可选：填入群聊 Dialog ID，也可进入插件后通过原生选群设置
     description:
-      en: When configured, public recognition cards are automatically posted to this DooTask group chat.
-      zh: 配置后，公开发送的赞赏卡片将同步推送至该 DooTask 文化群聊
+      en: When configured, public recognition cards are automatically posted to this group chat.
+      zh: 配置后，公开发送的赞赏卡片将同步推送至该文化群聊
     type: text
   - name: KUDOS_SKIP_SEED
     label:

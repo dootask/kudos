@@ -11,7 +11,7 @@ A quick "thanks" in a side chat disappears by lunch, and annual reviews come way
 
 ## Key Features
 
-- **Public Shoutouts with Value Badges**: Pick one or more colleagues, attach a custom company value badge, choose a point amount (10 / 20 / 30 / 50), and share what they did. Recipients get an instant DooTask bot alert, and posts can mirror into your team culture group.
+- **Public Shoutouts with Value Badges**: Pick one or more colleagues, attach a custom company value badge, choose a point amount (10 / 20 / 30 / 50), and share what they did. Recipients get an instant bot alert, and posts can mirror into your team culture group.
 - **Two-Wallet Point Pool That Prevents Gaming**: Everyone gets a **Monthly Giving Allowance** (default 100 pts, resets on the 1st with no rollover so people actually use it) separate from their **Earned Balance** (never expires, spendable on perks). Self-kudos and self-boosts are blocked automatically, and multi-recipient shoutouts check the full total before posting.
 - **Culture Wall & +5 Boosts**: Browse team shoutouts, leave blessings, and tap **+5 Boost** to chip in extra points from your own monthly allowance when someone's story stands out.
 - **Leaderboards by Period & Value**: Filter top recipients, generous givers, and value champions across the month, quarter, or year—ready for all-hands callouts.
@@ -25,7 +25,7 @@ A quick "thanks" in a side chat disappears by lunch, and annual reviews come way
 
 ## Quick Start
 
-1. Open **Kudos & Culture** from the DooTask App Center. Admins start in **Ledger & HR → Rules & Badges** to set the monthly allowance, optional culture chat group, and value badges, then stock items in **Rewards Mall**.
+1. Open **Kudos & Culture** from your workspace App Center. Admins start in **Ledger & HR → Rules & Badges** to set the monthly allowance, optional culture chat group, and value badges, then stock items in **Rewards Mall**.
 2. Any team member can click **Send Kudos**, pick colleagues and a value badge, add points, and write a concrete thank-you note.
 3. Recipients spend earned points in **Rewards Mall**, while admins process and fulfill pending requests in **Ledger & HR → HR Fulfillment Desk**.
 

@@ -176,7 +176,7 @@ async fn AppState::authenticate(
   let token = @plugin_kit.extract_bearer_token(headers)
   if self.auth_hook is Some(hook) {
     match token {
-      None => raise @plugin_kit.Unauthorized("缺少身份令牌，请先登录 DooTask")
+      None => raise @plugin_kit.Unauthorized("缺少身份令牌，请先登录工作区账号")
       Some(t) =>
         match hook(t) {
           Some(u) => {
